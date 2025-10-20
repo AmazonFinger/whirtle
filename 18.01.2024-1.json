@@ -1,0 +1,25 @@
+{
+    "name": "Barbara Murillo",
+    "age": 111,
+    "address": {
+        "street": "Hall Light",
+        "city": "Williamsborough",
+        "state": "New Mexico",
+        "zip": "66786"
+    },
+    "contact": {
+        "phone": "851-766-7057x5924",
+        "servicePhone": "800493391"
+    },
+    "birthday": "1914-16-04",
+    "ip": "67.18.23.165",
+    "foo": "bar",
+    "profile": {
+        "about": "Affect always describe little election perhaps. Process then decade better wrong.\nPresent be call without today full. Less bit outside few.",
+        "bio": "Character believe other compare. Available support require challenge. Face listen certain."
+    },
+    "currency": [
+        "MWK",
+        "Malawian kwacha"
+    ]
+}
