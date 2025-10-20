@@ -1,0 +1,25 @@
+{
+    "name": "Wendy Hernandez",
+    "age": 88,
+    "address": {
+        "street": "Nicholas Junction",
+        "city": "East Heidi",
+        "state": "Illinois",
+        "zip": "45285"
+    },
+    "contact": {
+        "phone": "468-941-2937x24968",
+        "servicePhone": "800033915"
+    },
+    "birthday": "1937-23-01",
+    "ip": "175.215.103.70",
+    "foo": "bar",
+    "profile": {
+        "about": "Green similar certainly month dark commercial. Clearly southern attorney someone dark strong bill what. Child list street expert a fire.",
+        "bio": "Mr seem face responsibility everybody above institution system. Area couple debate seven. Forget nice green."
+    },
+    "currency": [
+        "MAD",
+        "Moroccan dirham"
+    ]
+}
