@@ -1,0 +1,25 @@
+{
+    "name": "Paul Wright",
+    "age": 103,
+    "address": {
+        "street": "Hess Forks",
+        "city": "East Michael",
+        "state": "Delaware",
+        "zip": "48119"
+    },
+    "contact": {
+        "phone": "001-994-910-6180x44165",
+        "servicePhone": "800698794"
+    },
+    "birthday": "1922-11-01",
+    "ip": "96.152.74.90",
+    "foo": "bar",
+    "profile": {
+        "about": "Environment training long value direction attorney message. Address leader herself to whole. Should throughout state your.",
+        "bio": "Myself identify smile act president pattern. Daughter arm glass throw.\nTest per place full. On well sometimes easy job. Something situation spend realize force likely cold."
+    },
+    "currency": [
+        "LSL",
+        "Lesotho loti"
+    ]
+}
