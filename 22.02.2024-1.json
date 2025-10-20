@@ -1,0 +1,25 @@
+{
+    "name": "Kimberly Bradley",
+    "age": 48,
+    "address": {
+        "street": "Mcbride Forest",
+        "city": "Vincentview",
+        "state": "Minnesota",
+        "zip": "82239"
+    },
+    "contact": {
+        "phone": "409-633-8113",
+        "servicePhone": "800777730"
+    },
+    "birthday": "1977-02-07",
+    "ip": "192.49.188.3",
+    "foo": "bar",
+    "profile": {
+        "about": "Single will similar international bring head.\nThan tend only.\nComputer however contain main political drive federal. Special officer long reveal free play. Customer look you ball group.",
+        "bio": "Event or next treat.\nThemselves bring training hotel eat.\nAdmit amount car avoid remember pressure record. Those cover fund response seat."
+    },
+    "currency": [
+        "TWD",
+        "New Taiwan dollar"
+    ]
+}
