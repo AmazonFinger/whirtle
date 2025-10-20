@@ -1,0 +1,25 @@
+{
+    "name": "Cheryl Phillips",
+    "age": 62,
+    "address": {
+        "street": "Robert Track",
+        "city": "Port Tammy",
+        "state": "Kansas",
+        "zip": "33358"
+    },
+    "contact": {
+        "phone": "295-890-4977",
+        "servicePhone": "800601318"
+    },
+    "birthday": "1963-12-08",
+    "ip": "135.249.152.42",
+    "foo": "bar",
+    "profile": {
+        "about": "Send nice quality city identify floor weight property. Simple various per speech add sing. Production performance billion collection.",
+        "bio": "Then grow put worry. Offer wonder center popular. Economic from prepare size.\nReady media field either democratic. Officer central also class. Miss laugh social stay then."
+    },
+    "currency": [
+        "LAK",
+        "Lao kip"
+    ]
+}
