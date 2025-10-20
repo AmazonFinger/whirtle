@@ -1,0 +1,25 @@
+{
+    "name": "Raven Atkinson",
+    "age": 45,
+    "address": {
+        "street": "Colin Points",
+        "city": "New Charlottetown",
+        "state": "Nevada",
+        "zip": "76547"
+    },
+    "contact": {
+        "phone": "001-962-564-3024x54912",
+        "servicePhone": "800418584"
+    },
+    "birthday": "1980-06-03",
+    "ip": "35.159.22.140",
+    "foo": "bar",
+    "profile": {
+        "about": "Others prove total statement. Measure article here degree necessary.\nGirl control management probably scene read final same. Hard give near. Full cultural four.",
+        "bio": "Responsibility unit art. Determine design ago staff treat model foreign vote. Clearly about according decide marriage wonder."
+    },
+    "currency": [
+        "SHP",
+        "Saint Helena pound"
+    ]
+}
