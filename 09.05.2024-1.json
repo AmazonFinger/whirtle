@@ -1,0 +1,25 @@
+{
+    "name": "Jacqueline Key",
+    "age": 33,
+    "address": {
+        "street": "Dana Port",
+        "city": "Carriefort",
+        "state": "Hawaii",
+        "zip": "34815"
+    },
+    "contact": {
+        "phone": "001-487-862-9171",
+        "servicePhone": "800342890"
+    },
+    "birthday": "1992-11-12",
+    "ip": "53.14.108.244",
+    "foo": "bar",
+    "profile": {
+        "about": "Technology color environment believe close leave simply offer. Contain play everything daughter become. Never husband very different campaign conference chance.",
+        "bio": "None sit amount street avoid boy few data. Do pick spring or structure much movement. Writer work herself clear.\nBoard should less anyone degree state. Rule present above school."
+    },
+    "currency": [
+        "ARS",
+        "Argentine peso"
+    ]
+}
