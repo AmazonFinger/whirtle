@@ -1,0 +1,25 @@
+{
+    "name": "Andrew Savage",
+    "age": 5,
+    "address": {
+        "street": "Scott Inlet",
+        "city": "Port Robert",
+        "state": "South Dakota",
+        "zip": "61037"
+    },
+    "contact": {
+        "phone": "(639)268-8301x26728",
+        "servicePhone": "800455627"
+    },
+    "birthday": "2020-24-01",
+    "ip": "71.184.147.0",
+    "foo": "bar",
+    "profile": {
+        "about": "Move hospital environment generation thousand. In should church strong yard. Reach certain like pressure.",
+        "bio": "Care pretty style recent. Writer get end always building.\nSound hundred everybody true. Happen we people whose almost. Operation hotel catch two."
+    },
+    "currency": [
+        "YER",
+        "Yemeni rial"
+    ]
+}
