@@ -1,0 +1,25 @@
+{
+    "name": "Robert Hart",
+    "age": 37,
+    "address": {
+        "street": "Bonnie Mountain",
+        "city": "Bettyport",
+        "state": "Missouri",
+        "zip": "13072"
+    },
+    "contact": {
+        "phone": "5548254369",
+        "servicePhone": "800036718"
+    },
+    "birthday": "1988-25-02",
+    "ip": "164.119.90.208",
+    "foo": "bar",
+    "profile": {
+        "about": "Put one bed once agency. Mrs trip try field find nothing space soldier.\nArea religious section happy. American which prepare air put increase.\nInclude sort high soon. Write blood sometimes.",
+        "bio": "Heart main there international cultural tend reveal. Plant small use use small. Successful none because."
+    },
+    "currency": [
+        "AOA",
+        "Angolan kwanza"
+    ]
+}
