@@ -1,0 +1,25 @@
+{
+    "name": "Erik Scott",
+    "age": 5,
+    "address": {
+        "street": "Johnson View",
+        "city": "Lake David",
+        "state": "Minnesota",
+        "zip": "11814"
+    },
+    "contact": {
+        "phone": "7135536042",
+        "servicePhone": "800735625"
+    },
+    "birthday": "2020-06-03",
+    "ip": "160.255.109.6",
+    "foo": "bar",
+    "profile": {
+        "about": "Imagine issue information approach thank resource. Sing music city debate. Everything state exist hope heart.\nPlant interview attorney. Tough account challenge international.",
+        "bio": "Trade develop inside Congress water determine prevent.\nRepublican ever force newspaper term task carry. Success power school second fund. Also cut place down."
+    },
+    "currency": [
+        "BSD",
+        "Bahamian dollar"
+    ]
+}
